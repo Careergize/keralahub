@@ -70,7 +70,7 @@ function Footer({onPlan}){
   return <footer><div className="wrap">
     {enabled==='Yes'&&<div className="newsletter"><div>{title&&<h2>{title}</h2>}{description&&<p>{description}</p>}</div><form onSubmit={subscribe}><label className="sr-only" htmlFor="newsletter-email">{label}</label><input id="newsletter-email" name="email" type="email" aria-label={label} placeholder={label} required/>{button&&<button className="pill" disabled={busy}>{busy?saving:button}<ArrowRight size={16}/></button>}<p role="status">{status}</p></form></div>}
     <div className="footer-links"><div><Brand/>{address&&<p className="mt-4 whitespace-pre-wrap">{address}</p>}</div><div>{explore&&<h3>{explore}</h3>}<NavLinks location="Footer explore"/></div><div>{plan&&<h3>{plan}</h3>}<NavLinks location="Footer plan"/></div><div>{social&&<h3>{social}</h3>}<NavLinks location="Footer social"/></div></div>
-    {copyright&&<p className="copyright">{copyright.replaceAll('{year}',String(new Date().getFullYear()))}</p>}
+    <div className="copyright">{copyright&&<p>{copyright.replaceAll('{year}',String(new Date().getFullYear()))}</p>}<p className={copyright?'mt-2':undefined}>Powered by Careergize LLP</p></div>
   </div></footer>;
 }
 function App(){
