@@ -10,7 +10,16 @@ for(const patch of [{rate:'-1'},{rate:'1.999'},{travellers:'0'},{travellers:'1.5
 const html=quotationDocument({record:{ID:'QUO-1',Description:'<script>alert(1)</script>',Amount:77600,Itinerary:'DAY 01\nArrival\n\nDAY 02\nDeparture'},details,customer:['C-1','Test Customer'],brand:{name:'KeralaHub'}});
 assert.ok(html.includes('&lt;script&gt;'));
 assert.ok(!html.includes('<script>alert'));
-assert.ok(html.includes('77,600.00'));
+assert.ok(html.includes('INR 9,700.00'));
+assert.ok(!html.includes('77,600.00'));
+assert.ok(!html.includes('×'));
+assert.ok(!html.includes('Total package price'));
+const fareExample=quotationDocument({record:{Amount:94995},details:{pricing:'person',rate:18999,travellers:5}});
+assert.ok(fareExample.includes('INR 18,999.00'));
+assert.ok(!fareExample.includes('94,995'));
+const groupFare=quotationDocument({record:{Amount:94995},details:{pricing:'group',rate:94995,travellers:5}});
+assert.ok(groupFare.includes('INR 94,995.00'));
+assert.ok(groupFare.includes('Total package price'));
 assert.ok(html.includes('Our approved terms'));
 assert.ok(!html.includes('Amount paid'));
 const photos=quotationDocument({record:{Amount:100,Description:'Kerala'},details:{coverImage:'https://images.example.com/cover.jpg',days:[{title:'Munnar',description:'Tea gardens',image:'https://images.example.com/munnar.jpg'},{title:'Kochi',image:'javascript:alert(1)'}]}});
