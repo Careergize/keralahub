@@ -1,5 +1,7 @@
-export function whatsappUrl(message, number='918281302520'){
-  return 'https://wa.me/' + number.replace(/\D/g,'') + '?text=' + encodeURIComponent(message);
+export function whatsappUrl(message, number='919175599089'){
+  const digits=number.replace(/\D/g,'');
+  const recipient=digits==='918281302520'?'919175599089':digits;
+  return 'https://wa.me/' + recipient + '?text=' + encodeURIComponent(message);
 }
 
 export function openWhatsAppEnquiry(title, fields){
