@@ -1,0 +1,222 @@
+[
+  {
+    "id": "travel-package-1-1",
+    "destination": "Agra-Delhi",
+    "title": "Delhi–Agra Itinerary",
+    "nights": 2,
+    "days": 3,
+    "transfer": "",
+    "image": "/packages/agra.jpg",
+    "imageAlt": "Taj Mahal and its reflecting pool in Agra"
+  },
+  {
+    "id": "travel-package-1-2",
+    "destination": "Agra-Delhi",
+    "title": "Delhi–Agra Itinerary",
+    "nights": 3,
+    "days": 4,
+    "transfer": "",
+    "image": "/packages/agra.jpg",
+    "imageAlt": "Taj Mahal and its reflecting pool in Agra"
+  },
+  {
+    "id": "travel-package-2-1",
+    "destination": "Himachal Pradesh",
+    "title": "Manali – Kasol Itinerary",
+    "nights": 4,
+    "days": 5,
+    "transfer": "",
+    "image": "/packages/manali.jpg",
+    "imageAlt": "Mountain landscape in Manali, Himachal Pradesh"
+  },
+  {
+    "id": "travel-package-2-2",
+    "destination": "Himachal Pradesh",
+    "title": "Manali with Kasol",
+    "nights": 5,
+    "days": 6,
+    "transfer": "",
+    "image": "/packages/manali.jpg",
+    "imageAlt": "Mountain landscape in Manali, Himachal Pradesh"
+  },
+  {
+    "id": "travel-package-3-1",
+    "destination": "Hyderabad",
+    "title": "Hyderabad",
+    "nights": 2,
+    "days": 3,
+    "transfer": "",
+    "image": "/packages/hyderabad.jpg",
+    "imageAlt": "Charminar monument in Hyderabad"
+  },
+  {
+    "id": "travel-package-3-2",
+    "destination": "Hyderabad",
+    "title": "Hyderabad",
+    "nights": 3,
+    "days": 4,
+    "transfer": "",
+    "image": "/packages/hyderabad.jpg",
+    "imageAlt": "Charminar monument in Hyderabad"
+  },
+  {
+    "id": "travel-package-4-1",
+    "destination": "Jammu & Kashmir",
+    "title": "Beyond Kashmir",
+    "nights": 4,
+    "days": 5,
+    "transfer": "Jammu to Jammu",
+    "image": "/packages/kashmir.jpg",
+    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+  },
+  {
+    "id": "travel-package-4-2",
+    "destination": "Jammu & Kashmir",
+    "title": "Kashmir",
+    "nights": 4,
+    "days": 5,
+    "transfer": "Srinagar to Srinagar",
+    "image": "/packages/kashmir.jpg",
+    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+  },
+  {
+    "id": "travel-package-4-3",
+    "destination": "Jammu & Kashmir",
+    "title": "Jammu – Kashmir Itinerary",
+    "nights": 5,
+    "days": 6,
+    "transfer": "Jammu to Jammu",
+    "image": "/packages/kashmir.jpg",
+    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+  },
+  {
+    "id": "travel-package-4-4",
+    "destination": "Jammu & Kashmir",
+    "title": "Kashmir with Gurez Valley",
+    "nights": 6,
+    "days": 7,
+    "transfer": "",
+    "image": "/packages/kashmir.jpg",
+    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+  },
+  {
+    "id": "travel-package-5-1",
+    "destination": "Kerala",
+    "title": "Munnar Itinerary",
+    "nights": 2,
+    "days": 3,
+    "transfer": "",
+    "image": "/packages/munnar.jpg",
+    "imageAlt": "Green tea plantations in Munnar"
+  },
+  {
+    "id": "travel-package-5-2",
+    "destination": "Kerala",
+    "title": "Wayanad Itinerary",
+    "nights": 2,
+    "days": 3,
+    "transfer": "",
+    "image": "/packages/wayanad.jpg",
+    "imageAlt": "Mountain landscape in Wayanad, Kerala"
+  },
+  {
+    "id": "travel-package-5-3",
+    "destination": "Kerala",
+    "title": "Munnar – Thekkady Itinerary",
+    "nights": 3,
+    "days": 4,
+    "transfer": "",
+    "image": "/packages/munnar.jpg",
+    "imageAlt": "Green tea plantations in Munnar"
+  },
+  {
+    "id": "travel-package-5-4",
+    "destination": "Kerala",
+    "title": "Munnar – Thekkady – Alleppey",
+    "nights": 4,
+    "days": 5,
+    "transfer": "",
+    "image": "/packages/alleppey.jpg",
+    "imageAlt": "Traditional houseboat on the Alleppey backwaters"
+  },
+  {
+    "id": "travel-package-5-5",
+    "destination": "Kerala",
+    "title": "South India Tapestry – Short Itinerary",
+    "nights": 10,
+    "days": 11,
+    "transfer": "",
+    "image": "/packages/alleppey.jpg",
+    "imageAlt": "Traditional houseboat on the Alleppey backwaters"
+  },
+  {
+    "id": "travel-package-6-1",
+    "destination": "Ladakh",
+    "title": "Leh Ladakh Itinerary",
+    "nights": 4,
+    "days": 5,
+    "transfer": "",
+    "image": "/packages/ladakh.jpg",
+    "imageAlt": "Pangong Lake in Leh Ladakh"
+  },
+  {
+    "id": "travel-package-6-2",
+    "destination": "Ladakh",
+    "title": "Leh Ladakh Itinerary",
+    "nights": 5,
+    "days": 6,
+    "transfer": "",
+    "image": "/packages/ladakh.jpg",
+    "imageAlt": "Pangong Lake in Leh Ladakh"
+  },
+  {
+    "id": "travel-package-7-1",
+    "destination": "Meghalaya",
+    "title": "Meghalaya",
+    "nights": 3,
+    "days": 4,
+    "transfer": "Pickup & drop: Guwahati Railway Station",
+    "image": "/packages/meghalaya.jpg",
+    "imageAlt": "Dawki waters in Meghalaya"
+  },
+  {
+    "id": "travel-package-7-2",
+    "destination": "Meghalaya",
+    "title": "Meghalaya",
+    "nights": 4,
+    "days": 5,
+    "transfer": "Pickup & drop: Guwahati Airport / Railway Station",
+    "image": "/packages/meghalaya.jpg",
+    "imageAlt": "Dawki waters in Meghalaya"
+  },
+  {
+    "id": "travel-package-8-1",
+    "destination": "Rajasthan",
+    "title": "Rajasthan – Jaipur, Jodhpur & Jaisalmer",
+    "nights": 4,
+    "days": 5,
+    "transfer": "",
+    "image": "/packages/rajasthan.jpg",
+    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan"
+  },
+  {
+    "id": "travel-package-8-2",
+    "destination": "Rajasthan",
+    "title": "Rajasthan – Jaipur, Jodhpur & Udaipur",
+    "nights": 4,
+    "days": 5,
+    "transfer": "",
+    "image": "/packages/rajasthan.jpg",
+    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan"
+  },
+  {
+    "id": "travel-package-8-3",
+    "destination": "Rajasthan",
+    "title": "Rajasthan – Jaipur, Jodhpur, Jaisalmer & Udaipur",
+    "nights": 6,
+    "days": 7,
+    "transfer": "",
+    "image": "/packages/rajasthan.jpg",
+    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan"
+  }
+]
