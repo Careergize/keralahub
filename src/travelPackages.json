@@ -7,7 +7,8 @@
     "days": 3,
     "transfer": "",
     "image": "/packages/agra.jpg",
-    "imageAlt": "Taj Mahal and its reflecting pool in Agra"
+    "imageAlt": "Taj Mahal and its reflecting pool in Agra",
+    "slug": "delhi-agra-2n-3d"
   },
   {
     "id": "travel-package-1-2",
@@ -17,7 +18,8 @@
     "days": 4,
     "transfer": "",
     "image": "/packages/agra.jpg",
-    "imageAlt": "Taj Mahal and its reflecting pool in Agra"
+    "imageAlt": "Taj Mahal and its reflecting pool in Agra",
+    "slug": "delhi-agra-3n-4d"
   },
   {
     "id": "travel-package-2-1",
@@ -27,7 +29,8 @@
     "days": 5,
     "transfer": "",
     "image": "/packages/manali.jpg",
-    "imageAlt": "Mountain landscape in Manali, Himachal Pradesh"
+    "imageAlt": "Mountain landscape in Manali, Himachal Pradesh",
+    "slug": "manali-kasol-4n-5d"
   },
   {
     "id": "travel-package-2-2",
@@ -37,7 +40,8 @@
     "days": 6,
     "transfer": "",
     "image": "/packages/manali.jpg",
-    "imageAlt": "Mountain landscape in Manali, Himachal Pradesh"
+    "imageAlt": "Mountain landscape in Manali, Himachal Pradesh",
+    "slug": "manali-with-kasol-5n-6d"
   },
   {
     "id": "travel-package-3-1",
@@ -47,7 +51,8 @@
     "days": 3,
     "transfer": "",
     "image": "/packages/hyderabad.jpg",
-    "imageAlt": "Charminar monument in Hyderabad"
+    "imageAlt": "Charminar monument in Hyderabad",
+    "slug": "hyderabad-2n-3d"
   },
   {
     "id": "travel-package-3-2",
@@ -57,7 +62,8 @@
     "days": 4,
     "transfer": "",
     "image": "/packages/hyderabad.jpg",
-    "imageAlt": "Charminar monument in Hyderabad"
+    "imageAlt": "Charminar monument in Hyderabad",
+    "slug": "hyderabad-3n-4d"
   },
   {
     "id": "travel-package-4-1",
@@ -67,7 +73,8 @@
     "days": 5,
     "transfer": "Jammu to Jammu",
     "image": "/packages/kashmir.jpg",
-    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+    "imageAlt": "Dal Lake in Srinagar, Kashmir",
+    "slug": "beyond-kashmir-4n-5d"
   },
   {
     "id": "travel-package-4-2",
@@ -77,7 +84,8 @@
     "days": 5,
     "transfer": "Srinagar to Srinagar",
     "image": "/packages/kashmir.jpg",
-    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+    "imageAlt": "Dal Lake in Srinagar, Kashmir",
+    "slug": "kashmir-4n-5d"
   },
   {
     "id": "travel-package-4-3",
@@ -87,7 +95,8 @@
     "days": 6,
     "transfer": "Jammu to Jammu",
     "image": "/packages/kashmir.jpg",
-    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+    "imageAlt": "Dal Lake in Srinagar, Kashmir",
+    "slug": "jammu-kashmir-5n-6d"
   },
   {
     "id": "travel-package-4-4",
@@ -97,7 +106,8 @@
     "days": 7,
     "transfer": "",
     "image": "/packages/kashmir.jpg",
-    "imageAlt": "Dal Lake in Srinagar, Kashmir"
+    "imageAlt": "Dal Lake in Srinagar, Kashmir",
+    "slug": "kashmir-gurez-valley-6n-7d"
   },
   {
     "id": "travel-package-5-1",
@@ -107,7 +117,8 @@
     "days": 3,
     "transfer": "",
     "image": "/packages/munnar.jpg",
-    "imageAlt": "Green tea plantations in Munnar"
+    "imageAlt": "Green tea plantations in Munnar",
+    "slug": "munnar-2n-3d"
   },
   {
     "id": "travel-package-5-2",
@@ -117,7 +128,8 @@
     "days": 3,
     "transfer": "",
     "image": "/packages/wayanad.jpg",
-    "imageAlt": "Mountain landscape in Wayanad, Kerala"
+    "imageAlt": "The green Western Ghats seen from Wayanad, Kerala",
+    "slug": "wayanad-2n-3d"
   },
   {
     "id": "travel-package-5-3",
@@ -127,7 +139,8 @@
     "days": 4,
     "transfer": "",
     "image": "/packages/munnar.jpg",
-    "imageAlt": "Green tea plantations in Munnar"
+    "imageAlt": "Green tea plantations in Munnar",
+    "slug": "munnar-thekkady-3n-4d"
   },
   {
     "id": "travel-package-5-4",
@@ -137,7 +150,8 @@
     "days": 5,
     "transfer": "",
     "image": "/packages/alleppey.jpg",
-    "imageAlt": "Traditional houseboat on the Alleppey backwaters"
+    "imageAlt": "Traditional houseboat on the Alleppey backwaters",
+    "slug": "munnar-thekkady-alleppey-4n-5d"
   },
   {
     "id": "travel-package-5-5",
@@ -147,7 +161,8 @@
     "days": 11,
     "transfer": "",
     "image": "/packages/alleppey.jpg",
-    "imageAlt": "Traditional houseboat on the Alleppey backwaters"
+    "imageAlt": "Traditional houseboat on the Alleppey backwaters",
+    "slug": "south-india-tapestry-10n-11d"
   },
   {
     "id": "travel-package-6-1",
@@ -157,7 +172,8 @@
     "days": 5,
     "transfer": "",
     "image": "/packages/ladakh.jpg",
-    "imageAlt": "Pangong Lake in Leh Ladakh"
+    "imageAlt": "Pangong Tso lake and the surrounding mountains in Ladakh",
+    "slug": "leh-ladakh-4n-5d"
   },
   {
     "id": "travel-package-6-2",
@@ -167,7 +183,8 @@
     "days": 6,
     "transfer": "",
     "image": "/packages/ladakh.jpg",
-    "imageAlt": "Pangong Lake in Leh Ladakh"
+    "imageAlt": "Pangong Tso lake and the surrounding mountains in Ladakh",
+    "slug": "leh-ladakh-5n-6d"
   },
   {
     "id": "travel-package-7-1",
@@ -177,7 +194,8 @@
     "days": 4,
     "transfer": "Pickup & drop: Guwahati Railway Station",
     "image": "/packages/meghalaya.jpg",
-    "imageAlt": "Dawki waters in Meghalaya"
+    "imageAlt": "Dawki waters in Meghalaya",
+    "slug": "meghalaya-3n-4d"
   },
   {
     "id": "travel-package-7-2",
@@ -187,7 +205,8 @@
     "days": 5,
     "transfer": "Pickup & drop: Guwahati Airport / Railway Station",
     "image": "/packages/meghalaya.jpg",
-    "imageAlt": "Dawki waters in Meghalaya"
+    "imageAlt": "Dawki waters in Meghalaya",
+    "slug": "meghalaya-4n-5d"
   },
   {
     "id": "travel-package-8-1",
@@ -197,7 +216,8 @@
     "days": 5,
     "transfer": "",
     "image": "/packages/rajasthan.jpg",
-    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan"
+    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan",
+    "slug": "rajasthan-jaipur-jodhpur-jaisalmer-4n-5d"
   },
   {
     "id": "travel-package-8-2",
@@ -207,7 +227,8 @@
     "days": 5,
     "transfer": "",
     "image": "/packages/rajasthan.jpg",
-    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan"
+    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan",
+    "slug": "rajasthan-jaipur-jodhpur-udaipur-4n-5d"
   },
   {
     "id": "travel-package-8-3",
@@ -217,6 +238,7 @@
     "days": 7,
     "transfer": "",
     "image": "/packages/rajasthan.jpg",
-    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan"
+    "imageAlt": "Hawa Mahal in Jaipur, Rajasthan",
+    "slug": "rajasthan-jaipur-jodhpur-jaisalmer-udaipur-6n-7d"
   }
 ]

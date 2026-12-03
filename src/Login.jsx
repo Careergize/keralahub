@@ -1,3 +1,4 @@
+import AdminTravelPackages from './AdminTravelPackages';
 import {adminApi, sessionKey} from './adminApi';
 import AdminRecords from './AdminRecords';
 import cmsSchema from './cmsSchema.json';
@@ -49,7 +50,8 @@ export default function Login({showDashboard = false, adminView = 'Dashboard'}){
             {label: 'Customers', href: '/dashboard/customers/', icon: Users, active: adminView === 'Customers'},
             {label: 'Bookings', href: '/dashboard/bookings/', icon: CalendarDays, active: adminView === 'Bookings'},
             ...['Enquiries','Invoices','Quotations','Packages','Subscribers'].map(label => ({label, href: '/dashboard/' + label.toLowerCase() + '/', icon: CalendarDays, active: adminView === label})),
-            ...Object.keys(cmsSchema).map(label => ({label, href:'/dashboard/'+label.toLowerCase()+'/',icon:LayoutDashboard,active:adminView===label})),
+            {label:'Travel Packages',href:'/dashboard/travel-packages/',icon:CalendarDays,active:adminView==='TravelPackages'},
+            ...Object.keys(cmsSchema).filter(name=>name!=='TravelPackages').map(label => ({label, href:'/dashboard/'+label.toLowerCase()+'/',icon:LayoutDashboard,active:adminView===label})),
           ].map(({label, href, icon: Icon, active}) => <a key={href} href={href} aria-current={active ? 'page' : undefined} className="flex min-h-11 items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-brand aria-[current=page]:bg-brand-tint aria-[current=page]:font-semibold aria-[current=page]:text-brand-dark aria-[current=page]:ring-1 aria-[current=page]:ring-brand/25">
             <Icon size={18} aria-hidden="true"/> {label}
           </a>)}
@@ -81,10 +83,10 @@ export default function Login({showDashboard = false, adminView = 'Dashboard'}){
       </aside>
       <section aria-labelledby="dashboard-title" className="admin-workspace min-w-0 rounded-2xl bg-brand-tint p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-4">
-        <h1 id="dashboard-title" className="text-3xl font-semibold text-brand-dark">{adminView === 'Dashboard' ? 'Admin Dashboard' : adminView}</h1>
+        <h1 id="dashboard-title" className="text-3xl font-semibold text-brand-dark">{adminView === 'Dashboard' ? 'Admin Dashboard' : adminView==='TravelPackages'?'Travel Packages':adminView}</h1>
       </div>
       {error && <p role="alert">{error}</p>}
-      <AdminRecords view={adminView}/>
+      {adminView==='TravelPackages'?<AdminTravelPackages/>:<AdminRecords view={adminView}/>}
       </section>
       <nav className="admin-bottom-nav" aria-label="Quick admin navigation">{[{label:'Home',href:'/dashboard/',icon:LayoutDashboard,active:adminView==='Dashboard'},{label:'Enquiries',href:'/dashboard/enquiries/',icon:MessageSquare,active:adminView==='Enquiries'},{label:'Bookings',href:'/dashboard/bookings/',icon:CalendarDays,active:adminView==='Bookings'},{label:'Customers',href:'/dashboard/customers/',icon:Users,active:adminView==='Customers'}].map(({label,href,icon:Icon,active})=><a key={href} href={href} aria-current={active?'page':undefined}><Icon size={21}/><span>{label}</span></a>)}<button type="button" onClick={()=>document.getElementById('mobile-admin-menu')?.showModal()}><Menu size={21}/><span>More</span></button></nav>
     </main>;

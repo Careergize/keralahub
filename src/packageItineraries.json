@@ -1,0 +1,854 @@
+{
+  "delhi-agra-2n-3d": {
+    "days": [
+      {
+        "title": "Delhi welcome",
+        "description": "Settle into your hotel, then see India Gate, Qutub Minar, Lotus Temple and Connaught Place."
+      },
+      {
+        "title": "Agra heritage day",
+        "description": "Travel to the Taj Mahal and Agra Fort; return to Delhi after exploring the markets."
+      },
+      {
+        "title": "Old Delhi and departure",
+        "description": "See Red Fort, Jama Masjid, Raj Ghat and Chandni Chowk before your departure transfer."
+      }
+    ],
+    "inclusions": [
+      "Two hotel nights",
+      "Breakfast and evening meals",
+      "Delhi arrival/departure transfers",
+      "Agra excursion",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Guides and photography fees"
+    ]
+  },
+  "delhi-agra-3n-4d": {
+    "days": [
+      {
+        "title": "First day in Delhi",
+        "description": "Check in and explore India Gate, Qutub Minar and Connaught Place."
+      },
+      {
+        "title": "Historic Delhi",
+        "description": "Discover Red Fort, Jama Masjid, Raj Ghat, Lotus Temple and Chandni Chowk."
+      },
+      {
+        "title": "A day in Agra",
+        "description": "Visit the Taj Mahal and Agra Fort, then return to your Delhi hotel."
+      },
+      {
+        "title": "Farewell to Delhi",
+        "description": "Enjoy free time if your schedule allows, followed by your airport or station transfer."
+      }
+    ],
+    "inclusions": [
+      "Three hotel nights",
+      "Breakfast and evening meals",
+      "Delhi arrival/departure transfers",
+      "Agra excursion",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Guides and photography fees"
+    ]
+  },
+  "manali-kasol-4n-5d": {
+    "days": [
+      {
+        "title": "Overnight bus from Delhi",
+        "description": "Begin the journey to Manali aboard an overnight Volvo service."
+      },
+      {
+        "title": "Manali temples and markets",
+        "description": "Visit Hidimba Temple, Vashisht springs, the monastery, Club House and Mall Road after hotel arrival."
+      },
+      {
+        "title": "Solang mountain excursion",
+        "description": "Explore Solang Valley and accessible snow viewpoints. Activities and access depend on local conditions."
+      },
+      {
+        "title": "Kullu and the Parvati Valley",
+        "description": "Travel through Kullu to Kasol and Manikaran before the overnight bus to Delhi. Rafting costs extra."
+      },
+      {
+        "title": "Return to Delhi",
+        "description": "Your bus reaches Delhi in the morning, completing the trip."
+      }
+    ],
+    "inclusions": [
+      "Two nights in a Manali hotel",
+      "Three breakfasts; two evening meals",
+      "Return Delhi–Manali Volvo travel",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Permits, guides and adventure sports"
+    ]
+  },
+  "manali-with-kasol-5n-6d": {
+    "days": [
+      {
+        "title": "Journey into the hills",
+        "description": "Leave Delhi for an overnight road journey to Manali."
+      },
+      {
+        "title": "Temples and Old Manali",
+        "description": "Check in, then explore Hadimba Temple, Vashisht, the monastery, Old Manali and Mall Road."
+      },
+      {
+        "title": "Solang and Atal Tunnel",
+        "description": "Take a mountain excursion through Solang Valley towards Atal Tunnel; adventure activities are optional extras."
+      },
+      {
+        "title": "Across Kullu to Kasol",
+        "description": "See Kullu’s weaving stops and river scenery, visit Manikaran, then settle into Kasol."
+      },
+      {
+        "title": "Kasol and Chalal",
+        "description": "Explore village paths and riverside cafés before travelling overnight towards Delhi."
+      },
+      {
+        "title": "Delhi drop-off",
+        "description": "Complete the journey with arrival in Delhi and your onward transfer."
+      }
+    ],
+    "inclusions": [
+      "Three hotel nights; two overnight road journeys",
+      "Breakfast and evening meals",
+      "Delhi return transport",
+      "Solang, Atal Tunnel, Kullu and Kasol visits",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Hotel heating",
+      "Disruption-related expenses"
+    ]
+  },
+  "hyderabad-2n-3d": {
+    "days": [
+      {
+        "title": "Welcome to Hyderabad",
+        "description": "Check in, then visit Hussain Sagar, NTR Garden, Golconda Fort and Lumbini Park."
+      },
+      {
+        "title": "Explore Ramoji",
+        "description": "Spend the day at Ramoji Film City, including its basic admission and lunch."
+      },
+      {
+        "title": "City landmarks and farewell",
+        "description": "See Charminar, Mecca Masjid and the Ambedkar Statue as time allows, before your departure transfer."
+      }
+    ],
+    "inclusions": [
+      "Two hotel nights",
+      "Breakfast and evening meals",
+      "Basic Ramoji admission and lunch",
+      "Private sightseeing transport",
+      "Driver, toll and parking costs"
+    ],
+    "exclusions": [
+      "Other attraction admissions",
+      "Personal spending and travel cover",
+      "Meals beyond the stated plan"
+    ]
+  },
+  "hyderabad-3n-4d": {
+    "days": [
+      {
+        "title": "Hyderabad arrival",
+        "description": "Transfer to your hotel and enjoy time exploring neighbourhood streets and markets."
+      },
+      {
+        "title": "Fort and city circuit",
+        "description": "Explore Golconda Fort, NTR Garden, Lumbini Park and Charminar, ending at Hussain Sagar."
+      },
+      {
+        "title": "Film City outing",
+        "description": "Enjoy a full-day Ramoji Film City excursion with lunch, returning to Hyderabad for the night."
+      },
+      {
+        "title": "Temples and departure",
+        "description": "Visit Mecca Masjid, Birla Mandir and ISKCON before your airport or railway drop-off."
+      }
+    ],
+    "inclusions": [
+      "Three hotel nights",
+      "Breakfast, lunch and evening meals",
+      "Private sightseeing transport",
+      "Listed monument admissions",
+      "Driver, toll and parking costs"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Personal spending and travel cover",
+      "Unlisted meals"
+    ]
+  },
+  "beyond-kashmir-4n-5d": {
+    "days": [
+      {
+        "title": "From Jammu into Kashmir",
+        "description": "Drive to Srinagar and settle in for your first evening in the valley."
+      },
+      {
+        "title": "Village life at Naranag",
+        "description": "Continue through Ganderbal to Naranag for a homestay among mountain forests."
+      },
+      {
+        "title": "Domail trails and camping",
+        "description": "Walk to Domail’s riverside meadows; a longer Marchoi trek is optional. Sleep beside the river."
+      },
+      {
+        "title": "Sonamarg and Astanmarg",
+        "description": "Explore Sonamarg’s alpine scenery, then enjoy a homestay evening with music and a bonfire."
+      },
+      {
+        "title": "Dal Lake and return",
+        "description": "Take a shikara outing before the road journey back to Jammu."
+      }
+    ],
+    "inclusions": [
+      "Homestays and riverside camping",
+      "Breakfast and evening meals",
+      "Trip transport",
+      "Domail walk and camp experience",
+      "Bonfire, music and Dal Lake shikara"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Personal purchases",
+      "Travel-day lunches",
+      "Applicable entry permits",
+      "Unlisted experiences"
+    ]
+  },
+  "kashmir-4n-5d": {
+    "days": [
+      {
+        "title": "Srinagar welcome",
+        "description": "Transfer from the airport and explore the Mughal gardens and Dal Lake area."
+      },
+      {
+        "title": "Gulmarg mountain day",
+        "description": "Discover the meadows and mountain views. Gondola rides and snow activities are paid separately."
+      },
+      {
+        "title": "Along the Lidder to Pahalgam",
+        "description": "Explore Pahalgam; optional Aru and Betaab Valley visits require additional local transport."
+      },
+      {
+        "title": "Sonmarg glacier scenery",
+        "description": "Enjoy a day in Sonmarg, with optional pony trips at extra cost. Return to Srinagar."
+      },
+      {
+        "title": "Airport farewell",
+        "description": "Leave your hotel after breakfast for the transfer to Srinagar airport."
+      }
+    ],
+    "inclusions": [
+      "Four hotel nights",
+      "Meals under the confirmed MAP plan",
+      "Private sightseeing transport",
+      "Srinagar airport transfers",
+      "One-hour Dal Lake shikara",
+      "Driver, toll and parking costs; package taxes"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Gondola, pony rides and adventure sports",
+      "Local union taxis",
+      "Admissions, guides and extra boating",
+      "Personal purchases"
+    ]
+  },
+  "jammu-kashmir-5n-6d": {
+    "days": [
+      {
+        "title": "Jammu to the valley",
+        "description": "Travel by road to Srinagar and check into your accommodation."
+      },
+      {
+        "title": "Srinagar gardens and lake",
+        "description": "Explore Nishat and Shalimar gardens and Dal Lake, with time for a shikara outing."
+      },
+      {
+        "title": "A day in Gulmarg",
+        "description": "See the mountain meadows; optional Gondola tickets and activities are extra."
+      },
+      {
+        "title": "Pahalgam riverside scenery",
+        "description": "Travel beside the Lidder River. Local taxis for Aru and Betaab Valley are separate."
+      },
+      {
+        "title": "Sonmarg excursion",
+        "description": "Explore the alpine landscape; optional glacier and pony excursions cost extra."
+      },
+      {
+        "title": "Return journey to Jammu",
+        "description": "Drive back for your railway station or airport drop-off."
+      }
+    ],
+    "inclusions": [
+      "Hotel accommodation as confirmed in your quotation",
+      "Meals under the confirmed MAP plan",
+      "Private sightseeing transport",
+      "Pickup and drop-off arrangements",
+      "One-hour Dal Lake shikara"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Gondola, pony rides and adventure sports",
+      "Local union taxis",
+      "Admissions, guides and extra boating"
+    ]
+  },
+  "kashmir-gurez-valley-6n-7d": {
+    "days": [
+      {
+        "title": "Srinagar lakeside welcome",
+        "description": "Arrive, visit the gardens and markets, and enjoy a Dal Lake shikara outing."
+      },
+      {
+        "title": "Across Razdan to Gurez",
+        "description": "Drive over Razdan Pass into Gurez and check into your valley accommodation."
+      },
+      {
+        "title": "Gurez morning and Srinagar return",
+        "description": "Explore the valley surroundings before driving back to Srinagar."
+      },
+      {
+        "title": "Gulmarg excursion",
+        "description": "Spend the day in the mountains; optional Gondola and snow activities cost extra."
+      },
+      {
+        "title": "Sonmarg outing",
+        "description": "Explore river and glacier viewpoints; pony excursions are optional extras."
+      },
+      {
+        "title": "Onward to Pahalgam",
+        "description": "Travel to Pahalgam and explore nearby valleys, with local transport arrangements confirmed separately."
+      },
+      {
+        "title": "Airport transfer",
+        "description": "Return from Pahalgam to Srinagar airport for your onward journey."
+      }
+    ],
+    "inclusions": [
+      "Six accommodation nights",
+      "Breakfast and evening meals",
+      "Srinagar airport transfers",
+      "Gurez, Gulmarg, Sonmarg and Pahalgam trips",
+      "Dal Lake shikara",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Local union taxis",
+      "Hotel heating",
+      "Weather and road disruption expenses"
+    ]
+  },
+  "munnar-2n-3d": {
+    "days": [
+      {
+        "title": "Into Munnar from Kochi",
+        "description": "Drive past Cheeyappara and Valara waterfalls towards the tea hills and your hotel."
+      },
+      {
+        "title": "Munnar nature circuit",
+        "description": "Explore Eravikulam, Mattupetty, Echo Point and Top Station. Boating is an optional extra."
+      },
+      {
+        "title": "Return to Kochi",
+        "description": "Leave Munnar after breakfast for your airport or railway station drop-off."
+      }
+    ],
+    "inclusions": [
+      "Two nights in Munnar",
+      "Breakfast/dinner under the agreed plan",
+      "Kochi arrival/departure transfers",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Boat trips and adventure activities"
+    ]
+  },
+  "wayanad-2n-3d": {
+    "days": [
+      {
+        "title": "Wayanad from Kozhikode",
+        "description": "Take the ghat road to your resort; visit Pookode Lake and Lakkidi’s viewpoint."
+      },
+      {
+        "title": "Caves and waterfalls",
+        "description": "Explore Edakkal’s carvings and Soochipara Falls, followed by plantation time or relaxation."
+      },
+      {
+        "title": "Back to Kozhikode",
+        "description": "Check out after breakfast and travel to your departure point."
+      }
+    ],
+    "inclusions": [
+      "Two nights in Wayanad",
+      "Breakfast/dinner under the agreed plan",
+      "Kozhikode arrival/departure transfers",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Boat trips and adventure activities"
+    ]
+  },
+  "munnar-thekkady-3n-4d": {
+    "days": [
+      {
+        "title": "Kochi to the tea hills",
+        "description": "Reach Munnar via Cheeyappara and Valara waterfalls, then check in."
+      },
+      {
+        "title": "Munnar viewpoints",
+        "description": "Visit Eravikulam, Mattupetty, Echo Point and Top Station, with optional boating."
+      },
+      {
+        "title": "Thekkady spice country",
+        "description": "Travel to Thekkady for optional Periyar boating, plantation visits and traditional performances."
+      },
+      {
+        "title": "Journey back to Kochi",
+        "description": "Depart Thekkady after breakfast for your airport or station transfer."
+      }
+    ],
+    "inclusions": [
+      "Two nights Munnar; one night Thekkady",
+      "Breakfast/dinner under the agreed plan",
+      "Kochi arrival/departure transfers",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Boat trips and cultural performances"
+    ]
+  },
+  "munnar-thekkady-alleppey-4n-5d": {
+    "days": [
+      {
+        "title": "Kochi to Munnar",
+        "description": "Travel into the tea hills with waterfall stops on the way."
+      },
+      {
+        "title": "Explore Munnar",
+        "description": "Spend the day around Eravikulam, Mattupetty, Echo Point and Top Station."
+      },
+      {
+        "title": "Thekkady experiences",
+        "description": "Continue to Thekkady; boating, plantation tours and cultural shows are optional extras."
+      },
+      {
+        "title": "Alleppey houseboat night",
+        "description": "Board your houseboat for a backwater cruise, with meals served aboard."
+      },
+      {
+        "title": "Disembark and depart",
+        "description": "Return to Kochi after breakfast for your onward journey."
+      }
+    ],
+    "inclusions": [
+      "Two nights Munnar; one Thekkady; one houseboat",
+      "Hotel breakfasts and evening meals",
+      "All meals aboard the houseboat",
+      "Kochi arrival/departure transfers",
+      "Private transport for scheduled visits",
+      "Driver, road and parking costs",
+      "Applicable package taxes"
+    ],
+    "exclusions": [
+      "Flights and rail travel",
+      "Unlisted meals and personal spending",
+      "Travel cover",
+      "Unlisted activities and admission",
+      "Boat tickets and cultural performances",
+      "Weather/road disruption expenses"
+    ]
+  },
+  "south-india-tapestry-10n-11d": {
+    "days": [
+      {
+        "title": "Kochi heritage",
+        "description": "Explore Fort Kochi, waterfront landmarks and the old trading quarters."
+      },
+      {
+        "title": "Munnar hills",
+        "description": "Drive into the tea-growing highlands and settle into your resort."
+      },
+      {
+        "title": "Munnar lakes",
+        "description": "See Mattupetty, Kundala and Echo Point; optional activities cost extra."
+      },
+      {
+        "title": "Thekkady forests",
+        "description": "Travel onward with optional wildlife, spice and cultural experiences."
+      },
+      {
+        "title": "Madurai stop",
+        "description": "Continue to Tamil Nadu’s historic temple city."
+      },
+      {
+        "title": "Rameshwaram visit",
+        "description": "See Ramanathaswamy Temple; Dhanushkodi is optional if time allows."
+      },
+      {
+        "title": "Kanyakumari coast",
+        "description": "Explore coastal memorials and the southern seafront."
+      },
+      {
+        "title": "Kovalam via Poovar",
+        "description": "Reach Kovalam and unwind beside the sea."
+      },
+      {
+        "title": "Thiruvananthapuram circuit",
+        "description": "Visit city museums, galleries and temple landmarks."
+      },
+      {
+        "title": "Alleppey backwaters",
+        "description": "Explore canals, markets and the coast; houseboat arrangements depend on your booking."
+      },
+      {
+        "title": "Kochi departure",
+        "description": "Return to Kochi for your flight or train."
+      }
+    ],
+    "inclusions": [
+      "Ten accommodation nights",
+      "Kochi arrival/departure transfers",
+      "Hotel breakfasts",
+      "Scheduled private transport with driver costs and taxes",
+      "Houseboat only when specified"
+    ],
+    "exclusions": [
+      "Air, rail and bus fares",
+      "Admission, guides and camera fees",
+      "Optional experiences and personal spending",
+      "Travel cover; extra transport",
+      "Early/late hotel access"
+    ]
+  },
+  "leh-ladakh-4n-5d": {
+    "days": [
+      {
+        "title": "Welcome to Leh",
+        "description": "Transfer to your hotel and take time to acclimatize. Evening visits include Shanti Stupa, Leh Palace and markets."
+      },
+      {
+        "title": "Leh and the river confluence",
+        "description": "Explore Magnetic Hill, Pathar Sahib, Hall of Fame and the Indus–Zanskar meeting point."
+      },
+      {
+        "title": "Chang La to Pangong",
+        "description": "Cross Chang La to the lakeside camp, with time to enjoy the mountain scenery."
+      },
+      {
+        "title": "Back to Leh",
+        "description": "Enjoy the lake at sunrise before returning through mountain villages. Spend the evening at leisure."
+      },
+      {
+        "title": "Leh airport transfer",
+        "description": "Check out following breakfast and continue to the airport."
+      }
+    ],
+    "inclusions": [
+      "Four accommodation nights",
+      "Breakfast and evening meals",
+      "Leh airport transfers",
+      "Private sightseeing including Pangong",
+      "Required local permit and oxygen provision",
+      "Driver costs and package taxes"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Lunches and personal spending",
+      "Admissions and photography fees",
+      "Adventure sports and travel cover",
+      "Disruption-related costs",
+      "Unlisted services"
+    ]
+  },
+  "leh-ladakh-5n-6d": {
+    "days": [
+      {
+        "title": "Leh welcome and rest",
+        "description": "Transfer to your hotel for acclimatization, with evening visits around Shanti Stupa, the palace and market."
+      },
+      {
+        "title": "Leh heritage circuit",
+        "description": "See Hall of Fame, Magnetic Hill, Pathar Sahib and the Indus–Zanskar confluence."
+      },
+      {
+        "title": "Khardung La to Nubra",
+        "description": "Travel into Nubra Valley; explore Diskit Monastery and Hunder dunes. Camel rides are extra."
+      },
+      {
+        "title": "Shyok route to Pangong",
+        "description": "Journey beside the Shyok towards Pangong and stay near the lake."
+      },
+      {
+        "title": "Chang La return to Leh",
+        "description": "Enjoy the morning lakeside, then cross Chang La back to Leh."
+      },
+      {
+        "title": "Airport drop-off",
+        "description": "Depart your hotel after breakfast for Leh airport."
+      }
+    ],
+    "inclusions": [
+      "Five accommodation nights",
+      "Breakfast and evening meals",
+      "Leh airport transfers",
+      "Private transport to Nubra and Pangong",
+      "Required local permits and oxygen provision",
+      "Driver costs and package taxes"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Lunches and personal spending",
+      "Admissions and photography fees",
+      "Camel rides and adventure sports",
+      "Travel cover; disruption costs",
+      "Unlisted services"
+    ]
+  },
+  "meghalaya-3n-4d": {
+    "days": [
+      {
+        "title": "Guwahati to Shillong",
+        "description": "Railway pickup at 11am; stop at Umiam and Ward’s lakes before exploring Police Bazar."
+      },
+      {
+        "title": "Waterfalls and Dawki",
+        "description": "Visit Phe Phe, possibly Krang Suri, and Dawki’s river before continuing to Cherrapunji."
+      },
+      {
+        "title": "Nongriat bridge trek",
+        "description": "Walk to living root bridges; Blue Lagoon and Rainbow Falls require an optional extended trek."
+      },
+      {
+        "title": "Cherrapunji and return",
+        "description": "Explore falls and caves before the late-night Guwahati railway drop-off."
+      }
+    ],
+    "inclusions": [
+      "Three accommodation nights",
+      "Three morning meals",
+      "Guwahati station transfers",
+      "Four days of trip transport"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Travel cover and personal spending",
+      "Meals beyond the stated plan"
+    ]
+  },
+  "meghalaya-4n-5d": {
+    "days": [
+      {
+        "title": "Journey to Cherrapunji",
+        "description": "Travel from Guwahati via Shillong’s lake and market stops."
+      },
+      {
+        "title": "Nongriat walking day",
+        "description": "Explore living root bridges, Blue Lagoon and Rainbow Falls along the trekking route."
+      },
+      {
+        "title": "Waterfalls and Shillong",
+        "description": "Visit Cherrapunji’s falls and caves, subject to time, before returning to Shillong."
+      },
+      {
+        "title": "Mawlyngbna adventure",
+        "description": "Explore river-based activities and, if time permits, Split Rock before returning to Shillong."
+      },
+      {
+        "title": "Falls and Guwahati farewell",
+        "description": "See Phe Phe and Krang Suri before a late-night airport or station transfer."
+      }
+    ],
+    "inclusions": [
+      "Four accommodation nights",
+      "Four morning meals",
+      "Campsite evening meal",
+      "Guwahati transfers",
+      "Five days of trip transport",
+      "Road tolls and parking"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Travel cover and personal spending",
+      "Meals beyond the stated plan"
+    ]
+  },
+  "rajasthan-jaipur-jodhpur-jaisalmer-4n-5d": {
+    "days": [
+      {
+        "title": "Jaipur arrival circuit",
+        "description": "Settle in, then see Amber Fort, Jal Mahal and Hawa Mahal."
+      },
+      {
+        "title": "Jaipur heritage to Jodhpur",
+        "description": "Visit City Palace and Jantar Mantar before driving to Jodhpur."
+      },
+      {
+        "title": "Fort views and Jaisalmer",
+        "description": "Explore Mehrangarh and Jaswant Thada before continuing to Jaisalmer."
+      },
+      {
+        "title": "Golden city and desert camp",
+        "description": "See the fort, Patwon haveli and Gadisar, then enjoy Sam’s camel outing, performances and camp dinner."
+      },
+      {
+        "title": "Jaisalmer departure",
+        "description": "Transfer from your accommodation to the airport or railway station."
+      }
+    ],
+    "inclusions": [
+      "Four accommodation nights",
+      "Breakfasts and one desert-camp dinner",
+      "Private sightseeing transport",
+      "Sam dunes camel outing",
+      "Driver, road and parking costs; hotel taxes"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Monument admissions",
+      "Lunches and extra evening meals",
+      "Desert jeep outings",
+      "Personal spending and travel cover"
+    ]
+  },
+  "rajasthan-jaipur-jodhpur-udaipur-4n-5d": {
+    "days": [
+      {
+        "title": "Jaipur welcome",
+        "description": "Explore Amber Fort, Jal Mahal and Hawa Mahal after arrival."
+      },
+      {
+        "title": "Palaces and Jodhpur",
+        "description": "Visit City Palace and Jantar Mantar, then continue by road to Jodhpur."
+      },
+      {
+        "title": "Jodhpur to Udaipur",
+        "description": "See Mehrangarh and Jaswant Thada; stop at Ranakpur if time allows before reaching Udaipur."
+      },
+      {
+        "title": "Udaipur landmarks",
+        "description": "Visit City Palace, Jagdish Temple, Saheliyon Ki Bari and Fateh Sagar. Pichola boating is extra."
+      },
+      {
+        "title": "Udaipur farewell",
+        "description": "Enjoy breakfast before your airport or railway departure transfer."
+      }
+    ],
+    "inclusions": [
+      "Four accommodation nights",
+      "Breakfast and evening meals",
+      "Private sightseeing transport",
+      "Driver, road and parking costs; hotel taxes"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Monument admissions",
+      "Lunches and Pichola boating",
+      "Personal spending and travel cover"
+    ]
+  },
+  "rajasthan-jaipur-jodhpur-jaisalmer-udaipur-6n-7d": {
+    "days": [
+      {
+        "title": "Welcome to Jaipur",
+        "description": "Visit Amber Fort, Jal Mahal and Hawa Mahal after check-in."
+      },
+      {
+        "title": "Jaipur city day",
+        "description": "Explore City Palace, Jantar Mantar and neighbourhood markets."
+      },
+      {
+        "title": "Into Jodhpur",
+        "description": "Drive to Jodhpur and visit Mehrangarh Fort and Jaswant Thada."
+      },
+      {
+        "title": "Jaisalmer arrival",
+        "description": "Continue to Jaisalmer for Gadisar Lake and the local market."
+      },
+      {
+        "title": "Fort and dunes",
+        "description": "Explore Jaisalmer’s fort and haveli before a camel outing, performances and desert-camp dinner."
+      },
+      {
+        "title": "Drive to Udaipur",
+        "description": "Travel to Udaipur and relax after hotel arrival."
+      },
+      {
+        "title": "Udaipur and departure",
+        "description": "See palace, temple and lakeside landmarks before your onward transfer."
+      }
+    ],
+    "inclusions": [
+      "Six accommodation nights",
+      "Breakfast and evening meals",
+      "Private sightseeing transport",
+      "Sam dunes camel outing",
+      "Driver, road and parking costs; hotel taxes"
+    ],
+    "exclusions": [
+      "Air and railway travel",
+      "Monument admissions",
+      "Lunches and Udaipur boating",
+      "Personal spending and travel cover"
+    ]
+  }
+}

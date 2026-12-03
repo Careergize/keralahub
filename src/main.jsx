@@ -1,3 +1,4 @@
+import {isPackagePath,packageFromPath} from './packageRoutes';
 import TravelPackages from './TravelPackages';
 import TripPlanner from './TripPlanner';
 import SectionEffects from './SectionEffects';
@@ -23,6 +24,7 @@ import AboutUs from './AboutUs';
 const currentPath=window.location.pathname.replace(/\/?$/,'/');
 const adminViews=Object.fromEntries(['Customers','Bookings','Enquiries','Invoices','Quotations','Packages','Subscribers',...Object.keys(cmsSchema)].map(name=>['/dashboard/'+name.toLowerCase()+'/',name]));
 adminViews['/dashboard/']='Dashboard';
+adminViews['/dashboard/travel-packages/']='TravelPackages';
 const adminView=adminViews[currentPath];
 const isDashboard=Boolean(adminView),isLogin=currentPath==='/login/'||isDashboard;
 if(isDashboard&&!sessionStorage.getItem(sessionKey))window.location.replace('/login/');
@@ -80,12 +82,13 @@ function App(){
   const brand=useSetting('brandName'),currency=useSetting('currency'),whatsappNumber=useSetting('whatsappNumber'),whatsappMessage=useSetting('whatsappMessage'),whatsappLabel=useSetting('ui.whatsapp'),menuLabel=useSetting('ui.menu'),tripTitle=useSetting('ui.enquiryTitle'),tripForm=useSetting('tripFormKey');
   const [menu,setMenu]=useState(false),[planner,setPlanner]=useState(false);
   useEffect(()=>{
-    const page=['/holidays/','/travel-packages/'].includes(currentPath)?{Title:'Travel Packages',Description:'Explore travel packages across India, with destinations, durations and tailored quotations.'}:currentPath==='/customize-trip/'?{Title:'Customize your trip',Description:'Build your Kerala itinerary with multiple destinations and preferred hotels, and request a custom tour package.'}:['/about/','/about-us/'].includes(currentPath)?{Title:'About Us',Description:'Meet Jishnu K P, founder of Kerala Hub Holidays. Discover our personal approach to Kerala holidays, houseboat experiences and travel planning.'}:pages.find(row=>row.Path===currentPath);
-    document.title=isLogin?(adminView||'Sign in'):(page?[page.Title,brand].filter(Boolean).join(' | '):'Website');
+    const itineraryPackage=packageFromPath(currentPath,collections.TravelPackages||[]);
+    const page=itineraryPackage?{Title:`${itineraryPackage.title} ${itineraryPackage.nights}N/${itineraryPackage.days}D`,Description:`Explore the ${itineraryPackage.days}-day ${itineraryPackage.destination} itinerary, inclusions and exclusions. Request your tailored quotation.`}:isPackagePath(currentPath)?{Title:'Travel Packages',Description:'Explore travel packages across India, with destinations, durations and tailored quotations.'}:currentPath==='/customize-trip/'?{Title:'Customize your trip',Description:'Build your Kerala itinerary with multiple destinations and preferred hotels, and request a custom tour package.'}:['/about/','/about-us/'].includes(currentPath)?{Title:'About Us',Description:'Meet Jishnu K P, founder of Kerala Hub Holidays. Discover our personal approach to Kerala holidays, houseboat experiences and travel planning.'}:pages.find(row=>row.Path===currentPath);
+    document.title=isLogin?(adminView==='TravelPackages'?'Travel Packages':adminView||'Sign in'):(page?[page.Title,brand].filter(Boolean).join(' | '):'Website');
     let meta=document.querySelector('meta[name="description"]');
     if(!meta){meta=document.createElement('meta');meta.name='description';document.head.append(meta);}
     meta.content=page?.Description||'';
-  },[pages,brand]);
+  },[pages,brand,collections.TravelPackages]);
   const loaded=Object.keys(collections).length>0;
   if(!isLogin&&(loading||(!loaded&&error)))return <main className="site-loading" aria-busy={loading}><div className="loading-panel"><div className="loading-emblem" aria-hidden="true"><Compass size={36} strokeWidth={1.5}/></div><div role={loading?'status':'alert'} aria-live="polite"><p className="loading-eyebrow">{loading?'Your next adventure awaits':'Let’s try that again'}</p><h1>{loading?'Welcome to Kerala Hub Holidays':'We couldn’t load this page'}</h1><p className="loading-description">{loading?'Gathering the details for your next getaway…':'Please check your connection and try again in a moment.'}</p></div>{loading?<div className="loading-progress" aria-hidden="true"><span/></div>:<button className="pill" onClick={refresh}><RefreshCw size={16}/>Try again</button>}</div></main>;
   return <div className={isLogin?'app-shell':'app-shell public-site'}>
@@ -94,7 +97,7 @@ function App(){
       {isDashboard?<button className="ml-auto md:hidden" aria-label="Open admin menu" onClick={()=>document.getElementById('mobile-admin-menu')?.showModal()}><Menu/></button>:<><nav id="public-navigation" aria-label={menuLabel||'Navigation'} className={menu?'nav open':'nav'}><NavLinks location="Header" onNavigate={()=>setMenu(false)}/></nav><div className="header-actions">{currency&&<span><Globe size={17}/>{currency}</span>}{tripForm&&tripTitle&&<button aria-label={tripTitle} onClick={()=>setPlanner(true)}><UserCircle size={19}/></button>}<NavLinks location="Header actions"/></div><button aria-controls="public-navigation" className="mobile-toggle" aria-label={menuLabel||'Navigation'} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X/>:<Menu/>}</button></>}
     </header>
     {!isLogin&&error&&<div role="status" className="bg-amber-50 px-5 py-3 text-sm">Live updates are unavailable. Showing the last loaded sheet content. <button className="underline" onClick={refresh}>Retry</button></div>}
-    {isLogin?<Login showDashboard={isDashboard} adminView={adminView}/>:<>{['/holidays/','/travel-packages/'].includes(currentPath)?<TravelPackages/>:currentPath==='/customize-trip/'?<TripPlanner/>:['/about/','/about-us/'].includes(currentPath)?<AboutUs/>:<CmsPageFrame path={currentPath}/>}<Footer onPlan={()=>setPlanner(true)}/>{currentPath==='/'&&<Welcome/>}</>}
+    {isLogin?<Login showDashboard={isDashboard} adminView={adminView}/>:<>{isPackagePath(currentPath)?<TravelPackages path={currentPath}/>:currentPath==='/customize-trip/'?<TripPlanner/>:['/about/','/about-us/'].includes(currentPath)?<AboutUs/>:<CmsPageFrame path={currentPath}/>}<Footer onPlan={()=>setPlanner(true)}/>{currentPath==='/'&&<Welcome/>}</>}
     {!isLogin&&whatsappNumber&&whatsappMessage&&<a className="fixed bottom-5 right-5 z-30 grid size-14 place-items-center rounded-full bg-[#12753c] text-white shadow-lg" href={whatsappUrl(whatsappMessage,whatsappNumber)} aria-label={whatsappLabel||'WhatsApp'} target="_blank" rel="noopener noreferrer"><MessageCircle/></a>}
     {planner&&<Dialog title={tripTitle} onClose={()=>setPlanner(false)}><CmsForm formKey={tripForm}/></Dialog>}
   </div>;

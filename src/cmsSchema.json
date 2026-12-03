@@ -159,5 +159,27 @@
     "License",
     "Status",
     "Sort order"
+  ],
+  "TravelPackages": [
+    "ID",
+    "Title",
+    "Slug",
+    "Destination",
+    "Nights",
+    "Days",
+    "Transfer",
+    "Description",
+    "Image URL",
+    "Image alt",
+    "Image credit",
+    "Image source",
+    "Image license",
+    "Highlights",
+    "Itinerary",
+    "Inclusions",
+    "Exclusions",
+    "Featured",
+    "Status",
+    "Sort order"
   ]
 }

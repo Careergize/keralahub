@@ -55,17 +55,6 @@
     "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+Munnar+tea.jpg&udm=2"
   },
   {
-    "key": "wayanad",
-    "title": "Kerala-wayanad.jpg",
-    "alt": "Mountain landscape in Wayanad, Kerala",
-    "image": "/packages/wayanad.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Kerala-wayanad.jpg",
-    "author": "Abbas.hr",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+Kerala-wayanad.jpg&udm=2"
-  },
-  {
     "key": "alleppey",
     "title": "Alleppey houseboat.jpg",
     "alt": "Traditional houseboat on the Alleppey backwaters",
@@ -75,17 +64,6 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+Alleppey+houseboat.jpg&udm=2"
-  },
-  {
-    "key": "ladakh",
-    "title": "Pangong Lake Leh Ladakh.jpg",
-    "alt": "Pangong Lake in Leh Ladakh",
-    "image": "/packages/ladakh.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pangong_Lake_Leh_Ladakh.jpg",
-    "author": "UpdeshRana0143",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+Pangong+Lake+Leh+Ladakh.jpg&udm=2"
   },
   {
     "key": "meghalaya",
@@ -108,5 +86,27 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+Hawa+Mahal+in+Jaipur+India.jpg&udm=2"
+  },
+  {
+    "key": "ladakh",
+    "title": "Pangong Tso 2.jpg",
+    "alt": "Pangong Tso lake and the surrounding mountains in Ladakh",
+    "image": "/packages/ladakh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pangong_Tso_2.jpg",
+    "author": "KennyOMG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+Pangong+Tso+2.jpg&udm=2"
+  },
+  {
+    "key": "wayanad",
+    "title": "The Western Ghats from Wayanad, Kerala.jpg",
+    "alt": "The green Western Ghats seen from Wayanad, Kerala",
+    "image": "/packages/wayanad.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Western_Ghats_from_Wayanad,_Kerala.jpg",
+    "author": "Akhil Mohanan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "googleSearch": "https://www.google.com/search?q=site%3Acommons.wikimedia.org+The+Western+Ghats+from+Wayanad%2C+Kerala.jpg&udm=2"
   }
 ]

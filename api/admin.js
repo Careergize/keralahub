@@ -1,4 +1,4 @@
-const defaultUrl = 'https://script.google.com/macros/s/AKfycbwDIx_B8aklQ773xwOol5_f7lcWP1hjsvjfE1O9obfjNXG6_Kb6FdnHjzH6BxGKporPyw/exec';
+const defaultUrl = 'https://script.google.com/macros/s/AKfycbxrHt85bq5J1gInNdYOM33b-PqLFxmHBRuABQIQzEsHoXjPvMZaIs6K2RF1318ZUjNjQQ/exec';
 
 function createHandler(configuredUrl) {
 return async function handler(req, res) {
