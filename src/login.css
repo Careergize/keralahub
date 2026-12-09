@@ -100,6 +100,12 @@
 .admin-bottom-nav {display:none;}
 .admin-editor-actions {position:sticky;bottom:0;background:white;padding:12px 0;z-index:1;}
 .admin-record-editor {border:1px solid #dce4d6;}
+.quotation-records .admin-record-editor{scroll-margin-top:90px;}
+.quotation-records .admin-table .quotation-edit-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;margin:0 0 8px;border:1px solid #216636;border-radius:10px;background:#267a40;color:#fff;font-size:14px;font-weight:700;line-height:1.4;text-decoration:none;white-space:nowrap;cursor:pointer;box-shadow:0 2px 5px #163c2026;}
+.quotation-records .admin-table .quotation-edit-button:hover{background:#1c6030;}
+.quotation-records .admin-table .quotation-edit-button:focus-visible{outline:3px solid #75b988;outline-offset:3px;}
+.quotation-records .admin-table .quotation-edit-button:disabled{opacity:.55;cursor:wait;}
+@media(min-width:768px){.quotation-records .admin-table :is(th:last-child,.record-actions){position:sticky;right:0;z-index:1;box-shadow:-5px 0 10px #304c2710;}.quotation-records .admin-table .record-actions{background:#fff;}}
 @media(max-width:767px){
  .admin-site-header {min-height:60px;padding:6px 16px;}
  .admin-site-header .brand img {width:140px;}

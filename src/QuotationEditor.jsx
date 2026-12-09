@@ -36,7 +36,7 @@ export default function QuotationEditor({record,onChange,customers,busy,onSave,o
     win.location.replace(url);
     setTimeout(()=>URL.revokeObjectURL(url),60000);
   }
-  return <form className="admin-editor admin-record-editor invoice-editor" onSubmit={onSave}>
+  return <form className="admin-editor admin-record-editor invoice-editor" tabIndex={-1} aria-label={record.ID?'Edit quotation':'Create quotation'} onSubmit={onSave}>
     <header className="invoice-editor-heading"><div><p className="invoice-eyebrow">CUSTOMER TRAVEL PROPOSAL</p><h2>{record.ID?'Edit quotation':'Create quotation'}</h2><p>Build an itinerary and quote, then print or save it as a PDF for your customer.</p></div></header>
     {!record.ID&&<div className="quotation-example"><div><strong>Start with a Munnar trip example</strong><p>2 nights / 3 days · 2 adults · sample price INR 19,000. Replaces tour details; review before sharing.</p></div><button type="button" disabled={busy} onClick={useMunnarExample}>Use Munnar example</button></div>}
     <div className="invoice-layout"><div className="invoice-sections">
