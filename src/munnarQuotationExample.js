@@ -5,7 +5,7 @@ export const munnarQuotationExample={
   Inclusions:'2 nights accommodation in a proposed hotel / similar\nDaily breakfast\nPrivate AC sedan for Kochi pickup, sightseeing and drop\nDriver allowance, fuel, tolls and parking',
   Exclusions:'Flights / train tickets\nLunch, dinner and beverages\nEntrance fees, boating and optional activities\nPersonal expenses and services not listed above\nApplicable taxes, if any, to be confirmed in the final quote',
   details:{
-    pricing:'person',rate:'9500',travellers:'2',
+    pricing:'person',rate:'9500',travellers:'2',duration:'2 nights / 3 days',
     overview:'Enjoy a relaxed escape to Munnar with scenic hill roads, tea gardens and time to explore together. This sample starts and ends in Kochi and includes two nights in Munnar.',
     coverImage:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tea_plantation_in_Munnar.jpg/960px-Tea_plantation_in_Munnar.jpg',
     days:[
